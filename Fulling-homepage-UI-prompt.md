@@ -35,8 +35,6 @@
      - **Animation:** Fast, snappy transitions (duration-200/300ms).
 
   5. **Decorative Elements**
-     - **Tech Fluff:** Random hex codes, "System Online" indicators, pulsing dots, connecting
-  circuit lines.
      - **Backgrounds:** Faint grid lines (`linear-gradient`), scanlines, CRT flicker effects.
      - **Connectors:** Visible 1px lines connecting workflow steps (Pipe/Node visualization).
 
